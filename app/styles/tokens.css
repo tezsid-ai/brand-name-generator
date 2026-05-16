@@ -1,0 +1,18 @@
+:root {
+  --bg-base: #f4f3ff;
+  --surface: rgba(255, 255, 255, 0.75);
+  --surface-hover: rgba(255, 255, 255, 0.95);
+  --border: rgba(124, 58, 237, 0.12);
+  --primary: #7c3aed;
+  --accent: #ec4899;
+  --text-primary: #0d0b1e;
+  --text-muted: rgba(13, 11, 30, 0.45);
+  --radius-card: 20px;
+  --radius-input: 12px;
+  --radius-btn: 14px;
+  --glow: 0 0 40px rgba(124, 58, 237, 0.3);
+  --glow-accent: 0 0 40px rgba(236, 72, 153, 0.3);
+  --success: #4ade80;
+  --warning: #facc15;
+  --error: #f87171;
+}

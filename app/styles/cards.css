@@ -1,0 +1,45 @@
+.card-scene {
+  perspective: 1200px;
+  width: 100%;
+  height: 320px;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.card-scene:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.card-back {
+  transform: rotateY(180deg);
+}
+
+.card-back-bg::-webkit-scrollbar {
+  display: none;
+}
+
+.font-display {
+  font-family: "Poppins", sans-serif;
+}
+
+/* ── Mobile card adjustments ── */
+@media (max-width: 767px) {
+  .card-scene {
+    height: 280px;
+  }
+}

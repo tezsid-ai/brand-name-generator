@@ -1,0 +1,14 @@
+/* @import "tailwindcss"; */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+@import "./styles/tokens.css";
+@import "./styles/theme.css";
+@import "./styles/base.css";
+@import "./styles/inputs.css";
+@import "./styles/effects.css";
+@import "./styles/cards.css";
+@import "./styles/animations.css";
