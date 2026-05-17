@@ -126,10 +126,10 @@ export default function ResultsClient({ resultId }: ResultsClientProps) {
   if (isLoading) return <LoadingView />;
   if (loadError) return <ErrorView message={loadError} />;
   return (
-    <ResultsGrid
-      cards={cards}
-      groupNumerology={groupNumerology}
-      resultId={resultId}
-    />
+      <ResultsGrid
+        cards={cards}
+        groupNumerology={groupNumerology}
+        resultId={resultId}
+      />
   );
 }

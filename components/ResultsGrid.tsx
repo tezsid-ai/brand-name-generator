@@ -3,6 +3,7 @@
 import BrandCard from "@/components/BrandCard";
 import NumerologySummaryBar from "@/components/NumerologySummaryBar";
 import type { BrandCard as BrandCardType, GroupNumerology } from "@/types";
+import { useRouter } from "next/navigation";
 
 interface ResultsGridProps {
   cards: BrandCardType[];
@@ -15,6 +16,7 @@ export default function ResultsGrid({
   groupNumerology,
   resultId,
 }: ResultsGridProps) {
+  const router = useRouter();
   if (cards.length === 0) return null;
 
   return (
@@ -28,9 +30,62 @@ export default function ResultsGrid({
         </h2>
       </div>
 
-      {groupNumerology ? (
+       {groupNumerology ? (
         <NumerologySummaryBar groupNumerology={groupNumerology} />
       ) : null}
+
+ {/* <div style={{display:"flex", }}> */}
+  <div style={{ marginBottom: "24px" }}>
+        <button
+          type="button"
+          onClick={() => router.push("/")}
+          style={{
+            display: "inline-flex",
+            alignItems: "center",
+            gap: "8px",
+            padding: "10px 20px",
+            fontSize: "13px",
+            fontWeight: 500,
+            color: "var(--text-primary, #fff)",
+            background: "rgba(124,58,237,0.12)",
+            border: "1px solid rgba(124,58,237,0.35)",
+            borderRadius: "12px",
+            cursor: "pointer",
+            backdropFilter: "blur(12px)",
+            WebkitBackdropFilter: "blur(12px)",
+            transition: "all 0.25s ease",
+            letterSpacing: "0.01em",
+          }}
+          onMouseEnter={(e) => {
+            e.currentTarget.style.background = "rgba(124,58,237,0.12)";
+            e.currentTarget.style.borderColor = "rgba(124,58,237,0.35)";
+            e.currentTarget.style.color = "var(--text-primary, #fff)";
+          }}
+          onMouseLeave={(e) => {
+            e.currentTarget.style.background = "rgba(124,58,237,0.12)";
+            e.currentTarget.style.borderColor = "rgba(124,58,237,0.35)";
+            e.currentTarget.style.color = "var(--text-primary, #fff)";
+          }}
+        >
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="M19 12H5" />
+            <path d="M12 19l-7-7 7-7" />
+          </svg>
+          Back
+        </button>
+      </div>
+
+     
+ {/* </div> */}
 
       <div style={{
     display: "grid",

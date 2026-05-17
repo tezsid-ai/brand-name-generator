@@ -47,7 +47,7 @@ const privacySections = [
   },
   {
     title: "Contact",
-    body: "For privacy-related requests, contact: [CONTACT EMAIL PLACEHOLDER]",
+    body: "For privacy-related requests, contact: info@tezsid.com",
   },
 ];
 
@@ -189,9 +189,9 @@ export default function PrivacyPolicyPage() {
                 fontWeight: 500,
                 textDecoration: "underline",
               }}
-              href="mailto:[CONTACT EMAIL PLACEHOLDER]"
+              href="mailto:info@tezsid.com"
             >
-              [CONTACT EMAIL PLACEHOLDER]
+              info@tezsid.com
             </a>
           </div>
         </section>

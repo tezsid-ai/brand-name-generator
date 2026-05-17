@@ -34,40 +34,30 @@ export default function HeroSection() {
       {/* H1 */}
       <h1
         style={{
-          fontSize: "48px",
+          fontSize: "32px",
           fontWeight: 800,
           color: "var(--text-primary)",
           lineHeight: 1.1,
           letterSpacing: "-0.02em",
         }}
       >
-        Your Brand Name
+        AI Brand Name Generator with Numerology
       </h1>
 
-      {/* Italic subheading */}
-      {/* <p
-        className="gradient-text"
+      {/* Subheading */}
+      <h2
         style={{
-          fontSize: "20px",
-          fontStyle: "italic",
+          fontSize: "16px",
+          color: "var(--text-muted)",
+          maxWidth: "660px",
+          lineHeight: 1.7,
+          marginTop: "4px",
           fontWeight: 400,
         }}
       >
-        Written in the Stars
-      </p> */}
+        Generate powerful, meaningful, and lucky brand names based on numerology. Instantly check domain availability and build a brand identity that aligns with success.
+      </h2>
 
-      {/* Description */}
-      <p
-        style={{
-          fontSize: "13px",
-          color: "var(--text-muted)",
-          maxWidth: "480px",
-          lineHeight: 1.7,
-          marginTop: "4px",
-        }}
-      >
-        Complete 3 simple steps about your business and get 12 brand name ideas — each numerologically crafted and built for success from day one.
-      </p>
     </section>
   );
 }

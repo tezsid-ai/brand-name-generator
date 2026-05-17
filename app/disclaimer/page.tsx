@@ -31,7 +31,7 @@ const disclaimerSections = [
   },
   {
     title: "Contact",
-    body: "For questions, contact: [CONTACT EMAIL PLACEHOLDER]",
+    body: "For questions, contact: info@tezsid.com",
   },
 ];
 
@@ -168,9 +168,9 @@ export default function DisclaimerPage() {
                 fontWeight: 500,
                 textDecoration: "underline",
               }}
-              href="mailto:[CONTACT EMAIL PLACEHOLDER]"
+              href="mailto:info@tezsid.com"
             >
-              [CONTACT EMAIL PLACEHOLDER]
+              info@tezsid.com
             </a>
           </div>
         </section>
